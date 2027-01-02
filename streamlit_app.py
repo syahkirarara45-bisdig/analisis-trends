@@ -29,10 +29,11 @@ from laporan import teks_laporan, simpan_semua
 
 # =============================================================================
 # BAGIAN 1. PENGATURAN (boleh diubah)
+# Latihan 1: Nama aplikasi, kalimat pembuka, dan nama tab diganti
 # =============================================================================
-NAMA_APLIKASI = "Analisis Google Trends"
-SUBJUDUL = "Membandingkan minat pencarian beberapa kata kunci dari data Google Trends."
-NAMA_TAB = ["Ringkasan", "Grafik Tren", "Perbandingan", "Per Bulan", "Data", "Unduh Laporan"]
+NAMA_APLIKASI = "DompetKira: Tren Dompet Digital Indonesia"
+SUBJUDUL = "Dompet digital mana yang paling sering dicari orang Indonesia sepanjang 2026?"
+NAMA_TAB = ["Ringkasan Dompet", "Tren Mingguan", "Adu Dompet Digital", "Pola Bulanan", "Data Pencarian", "Unduh Laporan"]
 
 FOLDER_DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
